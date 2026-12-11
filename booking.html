@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Book a Tour | Garden Route Explorer</title>
+    <meta name="description" content="Book a guided Garden Route tour online. Get an instant price with group discounts and optional extras.">
+    <meta name="keywords" content="Garden Route tours, Knysna, Tsitsikamma, Plettenberg Bay, South Africa travel, Western Cape holidays">
+    <link rel="canonical" href="https://zanelerester.github.io/Garden-Route-Explorer/booking.html">
+    <meta property="og:title" content="Book a Tour | Garden Route Explorer">
+    <meta property="og:description" content="Book a guided Garden Route tour online. Get an instant price with group discounts and optional extras.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zanelerester.github.io/Garden-Route-Explorer/booking.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">🌿</span> Garden Route Explorer</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="booking.html" class="active" aria-current="page">Book a Tour</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / Book a Tour</div>
+                <h1>Book your tour</h1>
+                <p>Choose a tour, date and group size – your price updates instantly. Groups of 6+ get 10% off.</p>
+            </div>
+        </section>
+
+        <section class="section-alt">
+            <div class="container booking-layout">
+                <form class="form-card" id="booking-form" novalidate>
+                    <h2 style="margin-top:0">Trip details</h2>
+                    <div class="form-group">
+                        <label for="tour">Tour *</label>
+                        <select id="tour" required><option value="">Choose a tour…</option></select>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" required>
+                            <div class="error" aria-live="polite"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup">Pick-up town</label>
+                            <select id="pickup">
+                                <option>Knysna</option><option>George</option><option>Plettenberg Bay</option><option>Mossel Bay</option><option>Wilderness</option>
+                            </select>
+                            <div class="error"></div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="adults">Adults *</label>
+                            <input type="number" id="adults" min="1" max="20" value="2" required>
+                            <div class="error" aria-live="polite"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="children">Children (under 12, half price)</label>
+                            <input type="number" id="children" min="0" max="20" value="0">
+                            <div class="error" aria-live="polite"></div>
+                        </div>
+                    </div>
+                    <fieldset class="form-group" style="border:none;padding:0">
+                        <legend style="font-weight:700;margin-bottom:6px">Optional extras (per person)</legend>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="extras" data-price="180"> Picnic lunch (R180)</label>
+                            <label><input type="checkbox" name="extras" data-price="250"> Photo package (R250)</label>
+                            <label><input type="checkbox" name="extras" data-price="120"> Wine tasting (R120)</label>
+                        </div>
+                    </fieldset>
+
+                    <h2>Your details</h2>
+                    <div class="form-group">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" maxlength="60" autocomplete="name" required>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" maxlength="80" autocomplete="email" required>
+                            <div class="error" aria-live="polite"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" maxlength="16" placeholder="082 123 4567" autocomplete="tel" required>
+                            <div class="error" aria-live="polite"></div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Special requests</label>
+                        <textarea id="notes" rows="3" maxlength="300" placeholder="Dietary needs, mobility, celebrations…"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request booking</button>
+                    <div class="alert" id="booking-alert" role="status"></div>
+                </form>
+
+                <aside class="summary" aria-live="polite">
+                    <h3>Price summary</h3>
+                    <div class="summary-line"><span>Tour</span><span id="sum-tour">—</span></div>
+                    <div class="summary-line"><span>Guests</span><span id="sum-people">—</span></div>
+                    <div class="summary-line"><span>Tour price</span><span id="sum-base">R0</span></div>
+                    <div class="summary-line"><span>Extras</span><span id="sum-extras">R0</span></div>
+                    <div class="summary-line"><span>Group discount</span><span id="sum-discount">R0</span></div>
+                    <div class="summary-line summary-total"><span>Total</span><span id="sum-total">R0</span></div>
+                    <p style="font-size:0.9rem;color:var(--muted)">No payment is taken now. We confirm availability by email within 24 hours.</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>🌿 Garden Route Explorer</h3>
+                <p>Small-group tours and self-drive itineraries along South Africa's Garden Route, from Mossel Bay to Storms River.</p>
+                <form id="newsletter-form" class="btn-row" novalidate>
+                    <label for="newsletter-email" class="skip-link">Email address</label>
+                    <input id="newsletter-email" type="email" placeholder="Your email for travel deals" maxlength="80" style="padding:10px 14px;border-radius:999px;border:none;font:inherit;flex:1;min-width:180px">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="destinations.html?type=coast">Coastal escapes</a></li>
+                    <li><a href="destinations.html?type=forest">Forest adventures</a></li>
+                    <li><a href="destinations.html?type=mountain">Mountain passes</a></li>
+                    <li><a href="booking.html">Book a tour</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>📍 12 Waterfront Drive, Knysna</li>
+                    <li>📞 <a href="tel:+27443820000">044 382 0000</a></li>
+                    <li>✉️ <a href="mailto:hello@gardenrouteexplorer.co.za">hello@gardenrouteexplorer.co.za</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">© <span class="year">2026</span> Garden Route Explorer · Designed by Zanele Mbhele</div>
+    </footer>
+</body>
+</html>

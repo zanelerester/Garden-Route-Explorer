@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Destinations | Garden Route Explorer</title>
+    <meta name="description" content="Browse Garden Route destinations: Knysna, Tsitsikamma, Plettenberg Bay, Oudtshoorn and more. Search, filter and compare tours.">
+    <meta name="keywords" content="Garden Route tours, Knysna, Tsitsikamma, Plettenberg Bay, South Africa travel, Western Cape holidays">
+    <link rel="canonical" href="https://zanelerester.github.io/Garden-Route-Explorer/destinations.html">
+    <meta property="og:title" content="Destinations | Garden Route Explorer">
+    <meta property="og:description" content="Browse Garden Route destinations: Knysna, Tsitsikamma, Plettenberg Bay, Oudtshoorn and more. Search, filter and compare tours.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zanelerester.github.io/Garden-Route-Explorer/destinations.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">🌿</span> Garden Route Explorer</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html" class="active" aria-current="page">Destinations</a></li>
+                <li><a href="booking.html">Book a Tour</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / Destinations</div>
+                <h1>Garden Route destinations</h1>
+                <p>Search, filter and compare our tours, then open any destination for highlights and booking.</p>
+            </div>
+        </section>
+
+        <section class="section-alt">
+            <div class="container">
+                <div class="toolbar">
+                    <label class="skip-link" for="search">Search destinations</label>
+                    <input type="search" id="search" placeholder="🔍 Search by name or town" maxlength="40">
+                    <div class="chips" role="group" aria-label="Filter by type">
+                        <button class="chip active" data-type="all" type="button">All</button>
+                        <button class="chip" data-type="coast" type="button">Coast</button>
+                        <button class="chip" data-type="forest" type="button">Forest</button>
+                        <button class="chip" data-type="mountain" type="button">Mountains</button>
+                        <button class="chip" data-type="town" type="button">Towns</button>
+                    </div>
+                    <label class="skip-link" for="sort">Sort destinations</label>
+                    <select id="sort">
+                        <option value="rating">Sort: Top rated</option>
+                        <option value="price-asc">Price: low to high</option>
+                        <option value="price-desc">Price: high to low</option>
+                        <option value="name">Name A–Z</option>
+                    </select>
+                </div>
+                <p class="results-count" id="results-count" aria-live="polite"></p>
+                <div class="grid-3" id="destination-grid"></div>
+            </div>
+        </section>
+
+        <div class="modal" id="destination-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-box">
+                <button class="modal-close" type="button" aria-label="Close">×</button>
+                <div class="card-art" aria-hidden="true"></div>
+                <div class="modal-content">
+                    <h2 id="modal-title"></h2>
+                    <p class="card-meta" id="modal-meta"></p>
+                    <p id="modal-summary"></p>
+                    <h3>Highlights</h3>
+                    <ul id="modal-highlights"></ul>
+                    <p class="price" id="modal-price"></p>
+                    <a class="btn btn-primary" id="modal-book" href="booking.html">Book this tour</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>🌿 Garden Route Explorer</h3>
+                <p>Small-group tours and self-drive itineraries along South Africa's Garden Route, from Mossel Bay to Storms River.</p>
+                <form id="newsletter-form" class="btn-row" novalidate>
+                    <label for="newsletter-email" class="skip-link">Email address</label>
+                    <input id="newsletter-email" type="email" placeholder="Your email for travel deals" maxlength="80" style="padding:10px 14px;border-radius:999px;border:none;font:inherit;flex:1;min-width:180px">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="destinations.html?type=coast">Coastal escapes</a></li>
+                    <li><a href="destinations.html?type=forest">Forest adventures</a></li>
+                    <li><a href="destinations.html?type=mountain">Mountain passes</a></li>
+                    <li><a href="booking.html">Book a tour</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>📍 12 Waterfront Drive, Knysna</li>
+                    <li>📞 <a href="tel:+27443820000">044 382 0000</a></li>
+                    <li>✉️ <a href="mailto:hello@gardenrouteexplorer.co.za">hello@gardenrouteexplorer.co.za</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">© <span class="year">2026</span> Garden Route Explorer · Designed by Zanele Mbhele</div>
+    </footer>
+</body>
+</html>

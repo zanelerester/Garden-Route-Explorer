@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Garden Route Explorer | Tours & Travel in South Africa</title>
+    <meta name="description" content="Discover the Garden Route with guided tours to Knysna, Tsitsikamma, Plettenberg Bay and Oudtshoorn. Plan and book your South African coastal adventure.">
+    <meta name="keywords" content="Garden Route tours, Knysna, Tsitsikamma, Plettenberg Bay, South Africa travel, Western Cape holidays">
+    <link rel="canonical" href="https://zanelerester.github.io/Garden-Route-Explorer/">
+    <meta property="og:title" content="Garden Route Explorer | Tours & Travel in South Africa">
+    <meta property="og:description" content="Discover the Garden Route with guided tours to Knysna, Tsitsikamma, Plettenberg Bay and Oudtshoorn. Plan and book your South African coastal adventure.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zanelerester.github.io/Garden-Route-Explorer/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">🌿</span> Garden Route Explorer</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="booking.html">Book a Tour</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero">
+        <svg class="hero-art" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 220 L180 120 L330 200 L520 80 L700 190 L880 110 L1060 200 L1250 100 L1440 180 V400 H0Z" fill="#5b4b8a" opacity="0.55"/>
+            <path d="M0 270 L160 190 L300 250 L480 170 L640 250 L820 180 L980 260 L1160 190 L1320 250 L1440 220 V400 H0Z" fill="#2f6b4f"/>
+            <path d="M0 320 C240 290 420 340 720 310 C1000 285 1200 330 1440 300 V400 H0Z" fill="#1d6f8c"/>
+            <path d="M0 360 C300 340 500 375 760 355 C1040 335 1240 370 1440 350 V400 H0Z" fill="#f4ead8"/>
+        </svg>
+            <div class="container hero-content">
+                <h1>Where the forest meets the sea</h1>
+                <p>Explore lagoons, ancient forests and mountain passes on South Africa's most beautiful 300 km stretch of coast.</p>
+                <div class="btn-row">
+                    <a href="destinations.html" class="btn btn-primary">Explore destinations</a>
+                    <a href="booking.html" class="btn btn-outline">Book a tour</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container stats">
+                <div class="stat reveal"><strong data-count="300" data-suffix=" km">0</strong><span>of scenic coastline</span></div>
+                <div class="stat reveal"><strong data-count="9">0</strong><span>hand-picked destinations</span></div>
+                <div class="stat reveal"><strong data-count="4800" data-suffix="+">0</strong><span>happy travellers</span></div>
+                <div class="stat reveal"><strong data-count="12">0</strong><span>years guiding locally</span></div>
+            </div>
+        </section>
+
+        <section class="section-alt">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Top-rated experiences</h2>
+                    <p>Our travellers' favourite stops, chosen by their reviews.</p>
+                </div>
+                <div class="grid-3" id="featured-destinations"></div>
+                <p style="text-align:center;margin-top:30px"><a href="destinations.html" class="btn btn-outline">See all destinations</a></p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Why travel with us</h2>
+                    <p>Local guides who grew up on the Garden Route and know every hidden beach.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="feature reveal"><div class="feature-icon">🧭</div><h3>Local experts</h3><p>Every guide is born and raised on the Garden Route and FGASA-registered.</p></div>
+                    <div class="feature reveal"><div class="feature-icon">👥</div><h3>Small groups</h3><p>A maximum of 12 guests per tour, so you never feel like part of a crowd.</p></div>
+                    <div class="feature reveal"><div class="feature-icon">🌱</div><h3>Responsible travel</h3><p>We support local communities and follow leave-no-trace principles.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-alt">
+            <div class="container grid-2">
+                <div class="reveal">
+                    <h2>When should you visit?</h2>
+                    <p>The Garden Route has a mild climate all year round, but every season offers something different. Choose a season to see what to expect.</p>
+                </div>
+                <div class="season-widget reveal">
+                    <label for="season-select"><strong>Season</strong></label><br>
+                    <select id="season-select">
+                        <option value="summer">Summer</option>
+                        <option value="autumn">Autumn</option>
+                        <option value="winter">Winter</option>
+                        <option value="spring">Spring</option>
+                    </select>
+                    <div class="season-result" id="season-result" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="section-title reveal"><h2>What travellers say</h2></div>
+                <div class="grid-3">
+                    <div class="testimonial reveal"><p>"The Tsitsikamma canopy tour was the highlight of our honeymoon. Our guide knew every bird by its call!"</p><strong>Thandi &amp; Sipho, Johannesburg</strong></div>
+                    <div class="testimonial reveal"><p>"We saw a pod of over 100 dolphins in Plett. Brilliantly organised from start to finish."</p><strong>Emma, Cape Town</strong></div>
+                    <div class="testimonial reveal"><p>"Booking was easy and the family discount made it very affordable for the six of us."</p><strong>The Naidoo family, Durban</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="cta reveal">
+                    <h2>Ready for your Garden Route adventure?</h2>
+                    <p>Groups of six or more save 10% on every tour.</p>
+                    <a href="booking.html" class="btn btn-primary">Start planning</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>🌿 Garden Route Explorer</h3>
+                <p>Small-group tours and self-drive itineraries along South Africa's Garden Route, from Mossel Bay to Storms River.</p>
+                <form id="newsletter-form" class="btn-row" novalidate>
+                    <label for="newsletter-email" class="skip-link">Email address</label>
+                    <input id="newsletter-email" type="email" placeholder="Your email for travel deals" maxlength="80" style="padding:10px 14px;border-radius:999px;border:none;font:inherit;flex:1;min-width:180px">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="destinations.html?type=coast">Coastal escapes</a></li>
+                    <li><a href="destinations.html?type=forest">Forest adventures</a></li>
+                    <li><a href="destinations.html?type=mountain">Mountain passes</a></li>
+                    <li><a href="booking.html">Book a tour</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>📍 12 Waterfront Drive, Knysna</li>
+                    <li>📞 <a href="tel:+27443820000">044 382 0000</a></li>
+                    <li>✉️ <a href="mailto:hello@gardenrouteexplorer.co.za">hello@gardenrouteexplorer.co.za</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">© <span class="year">2026</span> Garden Route Explorer · Designed by Zanele Mbhele</div>
+    </footer>
+</body>
+</html>

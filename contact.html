@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Contact Us | Garden Route Explorer</title>
+    <meta name="description" content="Contact Garden Route Explorer in Knysna. Ask about tours, private trips and group bookings, or read our travel FAQ.">
+    <meta name="keywords" content="Garden Route tours, Knysna, Tsitsikamma, Plettenberg Bay, South Africa travel, Western Cape holidays">
+    <link rel="canonical" href="https://zanelerester.github.io/Garden-Route-Explorer/contact.html">
+    <meta property="og:title" content="Contact Us | Garden Route Explorer">
+    <meta property="og:description" content="Contact Garden Route Explorer in Knysna. Ask about tours, private trips and group bookings, or read our travel FAQ.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zanelerester.github.io/Garden-Route-Explorer/contact.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">🌿</span> Garden Route Explorer</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="booking.html">Book a Tour</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+                <h1>Get in touch</h1>
+                <p>Questions about a tour or planning something special? Our Knysna team is happy to help.</p>
+            </div>
+        </section>
+
+        <section class="section-alt">
+            <div class="container grid-2" style="align-items:start">
+                <form class="form-card" id="contact-form" novalidate>
+                    <h2 style="margin-top:0">Send us a message</h2>
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" maxlength="60" autocomplete="name" required>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" maxlength="80" autocomplete="email" required>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" required>
+                            <option value="">Choose a subject…</option>
+                            <option>Tour question</option>
+                            <option>Private or group trip</option>
+                            <option>Change a booking</option>
+                            <option>Other</option>
+                        </select>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" rows="5" maxlength="500" required></textarea>
+                        <small id="char-count" style="color:var(--muted)">0 / 500</small>
+                        <div class="error" aria-live="polite"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send message</button>
+                    <div class="alert" id="contact-alert" role="status"></div>
+                </form>
+
+                <div>
+                    <div class="form-card" style="margin-bottom:26px">
+                        <h2 style="margin-top:0">Visit our office</h2>
+                        <ul class="info-list">
+                            <li>📍 12 Waterfront Drive, Knysna, 6570</li>
+                            <li>📞 <a href="tel:+27443820000">044 382 0000</a></li>
+                            <li>✉️ <a href="mailto:hello@gardenrouteexplorer.co.za">hello@gardenrouteexplorer.co.za</a></li>
+                            <li>🕘 Mon–Fri 08:00–17:00 · Sat 09:00–13:00</li>
+                        </ul>
+                    </div>
+                    <div class="form-card">
+                        <h2 style="margin-top:0">Frequently asked questions</h2>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false" aria-controls="faq1">Do you offer hotel pick-ups?</button>
+                            <div class="accordion-panel" id="faq1"><p>Yes – we collect guests from accommodation in Knysna, George, Wilderness, Plettenberg Bay and Mossel Bay at no extra cost.</p></div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false" aria-controls="faq2">What is your cancellation policy?</button>
+                            <div class="accordion-panel" id="faq2"><p>Cancel up to 48 hours before your tour for a full refund. Tours cancelled because of bad weather are rescheduled or refunded.</p></div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false" aria-controls="faq3">Are tours suitable for children?</button>
+                            <div class="accordion-panel" id="faq3"><p>Most tours are family-friendly and children under 12 pay half price. Canopy tours have a minimum age of 7.</p></div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false" aria-controls="faq4">What should I bring?</button>
+                            <div class="accordion-panel" id="faq4"><p>Comfortable shoes, sunscreen, a hat, a light rain jacket and a water bottle. We supply snacks and drinks.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>🌿 Garden Route Explorer</h3>
+                <p>Small-group tours and self-drive itineraries along South Africa's Garden Route, from Mossel Bay to Storms River.</p>
+                <form id="newsletter-form" class="btn-row" novalidate>
+                    <label for="newsletter-email" class="skip-link">Email address</label>
+                    <input id="newsletter-email" type="email" placeholder="Your email for travel deals" maxlength="80" style="padding:10px 14px;border-radius:999px;border:none;font:inherit;flex:1;min-width:180px">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="destinations.html?type=coast">Coastal escapes</a></li>
+                    <li><a href="destinations.html?type=forest">Forest adventures</a></li>
+                    <li><a href="destinations.html?type=mountain">Mountain passes</a></li>
+                    <li><a href="booking.html">Book a tour</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>📍 12 Waterfront Drive, Knysna</li>
+                    <li>📞 <a href="tel:+27443820000">044 382 0000</a></li>
+                    <li>✉️ <a href="mailto:hello@gardenrouteexplorer.co.za">hello@gardenrouteexplorer.co.za</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">© <span class="year">2026</span> Garden Route Explorer · Designed by Zanele Mbhele</div>
+    </footer>
+</body>
+</html>
